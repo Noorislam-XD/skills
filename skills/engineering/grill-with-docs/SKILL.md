@@ -85,4 +85,6 @@ Only offer to create an ADR when all three are true:
 
 If any of the three is missing, skip the ADR. Use the format in [ADR-FORMAT.md](./ADR-FORMAT.md).
 
+New ADRs created during planning should usually be `proposed`, not `accepted`. Promote them to `accepted` only after the implementing work lands. If you are recording a decision that the current codebase already reflects, mark it `accepted`.
+
 </supporting-info>
